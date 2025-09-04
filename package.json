@@ -1,0 +1,30 @@
+{
+  "name": "blog_project",
+  "version": "1.0.0",
+  "description": "This is a sample website to practice website coding",
+  "main": "app.js",
+  "scripts": {
+    "start": "nodemon --inspect app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/datdao2005/nodejs_blog_web_coding_practice.git"
+  },
+  "keywords": [
+    "blog",
+    "web_practice",
+    "SE",
+    "database"
+  ],
+  "author": "d4t",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/datdao2005/nodejs_blog_web_coding_practice/issues"
+  },
+  "homepage": "https://github.com/datdao2005/nodejs_blog_web_coding_practice#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
